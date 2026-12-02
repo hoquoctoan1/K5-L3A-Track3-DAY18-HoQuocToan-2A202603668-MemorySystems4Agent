@@ -4,7 +4,7 @@
 
 - Họ và tên: Hồ Quốc Toản
 - MSSV: 2A202603668
-- Link repo và commit code đã chạy: [điền link repo và hash commit sau khi commit/push; log trong `lab/results/` được chạy trên working tree này]
+- Link repo và commit code đã chạy: https://github.com/hoquoctoan1/K5-L34-Track3-DAY18-HoQuocToan-2A202603668-MemorySystems4Agent — code đã chạy ở commit `d4406cf` (log trong `lab/results/` chạy lại trên đúng commit này, working tree sạch với `lab/src`, `lab/tests`, `report`)
 - Môi trường: Python 3.13.7, Windows 11. Cài đặt: `python -m pip install -r lab/config/requirements.txt`. Chạy từ root repo:
 
 ```bash
@@ -98,7 +98,7 @@ Không thực hiện bonus (không dùng live mode, không làm entity extractio
 | C7 | Định nghĩa chỉ số | 10 | 10 | `recall_points`, `heuristic_quality`, `format_rows`; mục "Hai bảng benchmark" | Không có; recall 0/0.5/1, quality 0–5, đủ 6 cột. Hạn chế: quality chỉ là so khớp chuỗi (đã ghi trong báo cáo). |
 | C8 | Giao thức benchmark | 10 | 10 | `run_agent_benchmark`, `_run_suite`; test spy; hai lần chạy giống nhau | Không có; mỗi recall một thread mới, state tạm mới mỗi suite, hai lần chạy giống nhau. |
 | C9 | Test cá nhân | 5 | 5 | `lab/tests/student/test_agents.py`; `pytest-student.txt`; kiểm tra đột biến | Không có; 4 test cốt lõi có assertion thật, kiểm tra đột biến bắt được cả 4 lỗi cố ý. |
-| C10 | Báo cáo và bằng chứng | 10 | 10 | báo cáo này; `lab/results/` | Không có; hai bảng, trade-off, memory growth, giới hạn, khai AI. Cần điền hash commit/link repo ở đầu báo cáo. |
+| C10 | Báo cáo và bằng chứng | 10 | 10 | báo cáo này; `lab/results/` | Không có; hai bảng, trade-off, memory growth, giới hạn, khai AI. |
 | | **Tổng bắt buộc** | **100** | **100/100** | | |
 
 **Tự chấm bonus** (ghi riêng, không cộng vào 100): B1 confidence threshold 0/3 · B2 memory decay 0/3 · B3 live mode 0/4 · **Tổng bonus 0/10** (không thực hiện bonus).
